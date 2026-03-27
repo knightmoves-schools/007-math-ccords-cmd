@@ -1,9 +1,10 @@
 ﻿namespace knightmoves;
 public class Math
 {
-var Sum = 1 + 4;
-var Difference = 5 - 2;
-var Product = 2 * 5;
-var Quotient = 15 / 2;
-var Remainder = 7 % 2;
+public int Sum = 1 + 4;
+public int Difference = 5 - 2;
+public int Product = 2 * 5;
+public int Quotient = 15 / 2;
+public int Remainder = 7 % 2;
+  
 }
